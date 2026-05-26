@@ -2,6 +2,8 @@
 
 Edge-bundling layer for deck.gl flow maps.
 
+![Edge-bundled flow map example](assets/example.png)
+
 ## Install
 
 ```bash
