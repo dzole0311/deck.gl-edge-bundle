@@ -1,0 +1,4 @@
+examples/
+*.tsbuildinfo
+tsup.config.ts
+tsconfig.json

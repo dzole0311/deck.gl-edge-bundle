@@ -1,0 +1,54 @@
+{
+  "name": "@dzole0311/deck.gl-edge-bundle",
+  "version": "0.1.0",
+  "description": "Edge-bundling layer for deck.gl - GPU-accelerated flow aggregation with centroid, spine, force, and force-gpu algorithms",
+  "license": "MIT",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "require": "./dist/index.cjs",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "deck.gl",
+    "deckgl",
+    "edge-bundling",
+    "flow-map",
+    "origin-destination",
+    "webgl",
+    "geospatial"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dzole0311/deck.gl-edge-bundle.git"
+  },
+  "peerDependencies": {
+    "@deck.gl/core": "^9.0.0",
+    "@deck.gl/layers": "^9.0.0"
+  },
+  "devDependencies": {
+    "@deck.gl/core": "^9.2.6",
+    "@deck.gl/layers": "^9.2.6",
+    "tsup": "^8.x",
+    "typescript": "~5.9.x"
+  },
+  "scripts": {
+    "build": "tsup",
+    "build:watch": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  }
+}

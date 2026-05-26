@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>deck.gl Edge Bundle Basic Example</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        font-family: system-ui, sans-serif;
+      }
+
+      #deck-canvas {
+        width: 100vw;
+        height: 100vh;
+        background:
+          linear-gradient(rgba(255, 255, 255, 0.78), rgba(255, 255, 255, 0.78)),
+          linear-gradient(90deg, rgba(120, 132, 148, 0.22) 1px, transparent 1px),
+          linear-gradient(rgba(120, 132, 148, 0.22) 1px, transparent 1px),
+          #dfe5e8;
+        background-size: auto, 64px 64px, 64px 64px, auto;
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="deck-canvas"></canvas>
+    <script type="module" src="./index.ts"></script>
+  </body>
+</html>
